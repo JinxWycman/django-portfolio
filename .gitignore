@@ -1,0 +1,18 @@
+# Django #
+*.log
+*.pot
+*.pyc
+_pycache_/
+db.sqlite3
+media
+
+# Virtualenv #
+venv/
+.venv/
+
+# VSCode #
+.vscode/
+
+# macOS / Windows junk #
+.DS_Store
+Thumbs.db
